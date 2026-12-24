@@ -1,0 +1,8 @@
+langchain
+faiss-cpu
+langchain-groq
+langchain-community
+chromadb
+sentence-transformers
+pypdf
+python-dotenv
