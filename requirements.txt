@@ -1,4 +1,5 @@
 langchain
+langchain-text-splitters
 faiss-cpu
 langchain-groq
 langchain-community
