@@ -7,3 +7,5 @@ chromadb
 sentence-transformers
 pypdf
 python-dotenv
+tiktoken # to use TokenTextSplitter technique
+pymupdf
