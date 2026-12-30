@@ -9,3 +9,8 @@ pypdf
 python-dotenv
 tiktoken # to use TokenTextSplitter technique
 pymupdf
+
+# for embeddings
+
+langchain-huggingface
+sentence-transformers
