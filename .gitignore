@@ -10,3 +10,6 @@ wheels/
 .venv
 
 .env
+
+1-VectorEmbeddings&Databases/chroma_db/
+1-VectorEmbeddings&Databases/temp_dir/
